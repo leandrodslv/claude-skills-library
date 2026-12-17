@@ -68,9 +68,9 @@ Conversation source : [résumé en 1 phrase de ce qui vient d'être fait]
 
 ## 📁 FICHIERS GÉNÉRÉS
 [liste des fichiers créés avec leur usage]
-- `echo-workbench.zip` — Interface React pour ECHO, déployer sur Vercel
-- `lens-agent.zip` — Agent audit LENS Claude Code
-- `uxr-agent-echo-final.zip` — Agent ECHO complet
+- `mon-interface.zip` — Interface web de l'agent A, à déployer
+- `agent-audit.zip` — Agent d'audit pour Claude Code
+- `agent-a-final.zip` — Agent A complet
 - etc.
 
 ---
@@ -78,19 +78,21 @@ Conversation source : [résumé en 1 phrase de ce qui vient d'être fait]
 ## 🔧 STACK & INFRASTRUCTURE
 [Outils, comptes, configurations importantes à se rappeler]
 - Claude Code : utilisé pour faire tourner les agents
-- Vercel : déploiement du workbench (gratuit)
-- Clé API Anthropic : dans .env.local
-- Notion MCP : connecté (url: https://mcp.notion.com/mcp)
-- Figma MCP : connecté (url: https://mcp.figma.com/mcp)
-- n8n : en place pour les workflows Alfred et veille
+- Hébergement : [service] pour [quoi]
+- Clés API : [service] — rangée dans [fichier non versionné, ex. .env.local] (jamais la valeur de la clé ici)
+- Serveurs MCP connectés : [Notion, Figma…], chacun avec mon propre compte
+- Automatisation : [outil] pour [workflows]
+
+> ⚠️ Ne jamais écrire une clé API, un jeton ou un mot de passe dans ce fichier :
+> seulement l'endroit où il est rangé.
 
 ---
 
 ## 📌 DÉCISIONS IMPORTANTES PRISES
 [Les choix structurants qui ne doivent pas être remis en question]
-- Architecture : agents séparés (ECHO + LENS) plutôt qu'un seul agent monolithique
-- Modèle : Sonnet 4.6 pour ECHO/LENS (qualité > coût pour UXR)
-- Backend workbench : Vercel API Routes (pas de Supabase, pas de n8n)
+- Architecture : agents séparés (A + B) plutôt qu'un seul agent monolithique
+- Modèle : [modèle] pour [agents] ([raison, ex. qualité > coût])
+- Backend : [choix] (et ce qu'on a écarté)
 - etc.
 
 ---
@@ -151,7 +153,7 @@ Quand l'utilisateur colle son CONTEXT.md en début de conversation :
 
    [2-3 phrases sur l'état global des projets]
 
-   Agents actifs : ECHO ✅ LENS ✅ [autres]
+   Agents actifs : [Agent A ✅] [Agent B 🔄] [autres]
    Prochaine étape recommandée : [la première action de la liste]
 
    On continue ?
