@@ -116,7 +116,7 @@ La bibliothèque regroupe actuellement plusieurs familles de skills.
 > fonctionne : un accès Figma ou Notion (via leur serveur MCP), Python 3,
 > Node.js, la CLI `gh`, un accès web… **Aucun** = il suffit de Claude Code.
 >
-> 🇫🇷 Les skills de « Mes skills » et les skills UX Research sont rédigés en
+> 🇫🇷 Les skills de « Mes skills » sont rédigés en
 > français ; les skills importés d'internet sont pour la plupart en anglais.
 
 # 🧑 Mes skills (créés par moi)
@@ -133,6 +133,17 @@ Skills que j'ai écrits moi-même, sans dépôt externe derrière. Classés par
 | Skill | Description | Source | Prérequis |
 |---------|-------------|--------|-----------|
 | `color-contrast-checker` | Analyse le contraste de couleurs d'une image (maquette, capture d'écran) et produit un rapport d'accessibilité WCAG/RGAA. | Original (skill personnel) | Aucun |
+
+### UX Research
+
+📁 `mes-skills/design/ux-research/.claude/skills/<nom>/`
+
+| Skill | Description | Source | Prérequis |
+|---------|-------------|--------|-----------|
+| `ux-research` | Génère des guides d'entretien utilisateur et questionnaires UX complets en français, adaptés à un contexte entreprise (clients et conseillers internes). | Original (skill personnel) | Aucun |
+| `uxr-preparation` | Prépare des entretiens UXR semi-directifs de A à Z (cadrage, profil participant, guide en 5 phases, checklist, grille de notes, biais à surveiller) et écrit dans Notion. | Original (skill personnel) | Accès Notion (MCP Notion) |
+| `uxr-synthese` | Analyse et synthétise des notes d'entretiens (grille Dit/Fait/Ressent/Besoin, affinity mapping, insights priorisés, persona, patterns cross-entretiens) et écrit dans Notion. | Original (skill personnel) | Accès Notion (MCP Notion) |
+| `uxr-recherche-secondaire` | Mène une recherche secondaire UX (desk research) rigoureuse : sources notées par fiabilité, triangulation, insights avec niveau de confiance, restitution exportable en Word. | Original (skill personnel) | Recherche web |
 
 ---
 
@@ -218,21 +229,6 @@ des produits tiers — voir la colonne **Source** pour l'origine exacte de
 chacun. Classés par **métier** puis par **catégorie**.
 
 ## 🎨 Design
-
-### UX Research
-
-📁 `importes/design/ux-research/.claude/skills/<nom>/`
-
-> ⚠️ Ces 4 skills viennent d'un compte Claude, sans dépôt public ni licence connue :
-> leur auteur et leurs conditions de réutilisation ne sont pas établis. À utiliser
-> à titre personnel tant que leur origine n'est pas confirmée.
-
-| Skill | Description | Source | Prérequis |
-|---------|-------------|--------|-----------|
-| `ux-research` | Génère des guides d'entretien utilisateur et questionnaires UX complets en français, adaptés à un contexte entreprise (clients et conseillers internes). | Compte Claude (pas de dépôt public identifié) | Aucun |
-| `uxr-preparation` | Prépare des entretiens UXR semi-directifs de A à Z (cadrage, profil participant, guide en 5 phases, checklist, grille de notes, biais à surveiller) et écrit dans Notion. | Compte Claude (pas de dépôt public identifié) | Accès Notion (MCP Notion) |
-| `uxr-synthese` | Analyse et synthétise des notes d'entretiens (grille Dit/Fait/Ressent/Besoin, affinity mapping, insights priorisés, persona, patterns cross-entretiens) et écrit dans Notion. | Compte Claude (pas de dépôt public identifié) | Accès Notion (MCP Notion) |
-| `uxr-recherche-secondaire` | Mène une recherche secondaire UX (desk research) rigoureuse : sources notées par fiabilité, triangulation, insights avec niveau de confiance, restitution exportable en Word. | Compte Claude (pas de dépôt public identifié) | Recherche web |
 
 ### UI / Product Design
 
@@ -541,7 +537,7 @@ Copie uniquement le dossier du skill voulu (c'est le dossier `<nom-du-skill>/`, 
 
 ```text
 # depuis cette bibliothèque
-importes/design/ux-research/.claude/skills/uxr-synthese/
+mes-skills/design/ux-research/.claude/skills/uxr-synthese/
 
 # vers ton projet
 MonProjet/

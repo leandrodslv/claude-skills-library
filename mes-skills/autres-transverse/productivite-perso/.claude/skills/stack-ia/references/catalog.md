@@ -18,6 +18,12 @@ pas ici, se rabattre sur un scan direct de `**/.claude/skills/*/SKILL.md`.
 ### 🎨 Design — Accessibilité
 - **`color-contrast-checker`** (📁 `mes-skills/design/accessibilite`) — Analyse le contraste de couleurs d'une image (maquette, capture d'écran) et produit un rapport d'accessibilité WCAG/RGAA. _(source : Original (skill personnel))_
 
+### 🎨 Design — UX Research
+- **`ux-research`** (📁 `mes-skills/design/ux-research`) — Génère des guides d'entretien utilisateur et questionnaires UX complets en français. _(source : Original (skill personnel))_
+- **`uxr-preparation`** (📁 `mes-skills/design/ux-research`) — Prépare des entretiens UXR semi-directifs de A à Z et écrit dans Notion. _(source : Original (skill personnel))_
+- **`uxr-synthese`** (📁 `mes-skills/design/ux-research`) — Analyse et synthétise des notes d'entretiens (Dit/Fait/Ressent/Besoin, affinity mapping, insights, persona). _(source : Original (skill personnel))_
+- **`uxr-recherche-secondaire`** (📁 `mes-skills/design/ux-research`) — Mène une recherche secondaire UX (desk research) rigoureuse, sources notées par fiabilité. _(source : Original (skill personnel))_
+
 ### 🤝 Handoff Design↔Dev
 - **`figma-to-code`** (📁 `mes-skills/handoff-design-dev`) — Convertit une maquette Figma en code HTML/CSS, React ou Vue pixel-perfect. _(source : Original (skill personnel))_
 - **`html-to-figma`** (📁 `mes-skills/handoff-design-dev`) — Convertit des fichiers HTML/CSS en maquette Figma pixel-perfect via le MCP Figma. _(source : Original (skill personnel))_
@@ -37,12 +43,6 @@ pas ici, se rabattre sur un scan direct de `**/.claude/skills/*/SKILL.md`.
 - **`to-markdown`** (📁 `mes-skills/autres-transverse/conversion-de-fichiers`) — Convertit n'importe quel fichier (Word, PowerPoint, Excel, OpenDocument, RTF, PDF texte/scanné avec OCR, SVG et diagrammes → Mermaid, HTML, EPUB, e-mails, notebooks, JSON/XML/YAML, images, archives, dossiers) en Markdown fiable pour l'IA : contrôle qualité automatique, moteurs externes optionnels testés avant usage, lecture visuelle guidée pour les scans et schémas, 100 % local. _(source : Original (skill personnel))_
 
 ## 🌐 Skills importés
-
-### 🎨 Design — UX Research
-- **`ux-research`** (📁 `importes/design/ux-research`) — Génère des guides d'entretien utilisateur et questionnaires UX complets en français. _(source : Compte Claude (pas de dépôt public identifié))_
-- **`uxr-preparation`** (📁 `importes/design/ux-research`) — Prépare des entretiens UXR semi-directifs de A à Z et écrit dans Notion. _(source : Compte Claude (pas de dépôt public identifié))_
-- **`uxr-synthese`** (📁 `importes/design/ux-research`) — Analyse et synthétise des notes d'entretiens (Dit/Fait/Ressent/Besoin, affinity mapping, insights, persona). _(source : Compte Claude (pas de dépôt public identifié))_
-- **`uxr-recherche-secondaire`** (📁 `importes/design/ux-research`) — Mène une recherche secondaire UX (desk research) rigoureuse, sources notées par fiabilité. _(source : Compte Claude (pas de dépôt public identifié))_
 
 ### 🎨 Design — UI / Product Design
 > ⚠️ `ui-ux-pro-max` est une base de connaissances générale ; `taste-skill`,
