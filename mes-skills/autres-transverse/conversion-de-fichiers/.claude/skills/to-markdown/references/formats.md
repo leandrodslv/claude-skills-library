@@ -33,7 +33,7 @@ Légende des moteurs : **natif** = Python standard, toujours disponible ; *(ext.
 | Archives | `.zip .tar .tgz .gz .bz2 .xz` | ouverture sûre, puis chaque membre converti |
 | Audio / vidéo | `.mp3 .wav .mp4 …` | **sur demande** : `--engines whisper` (faster-whisper) |
 
-Non convertibles (message explicite + piste) : Apple iWork sans LibreOffice (exporter en PDF/DOCX), Sketch, Publisher, Visio binaire `.vsd` (enregistrer en `.vsdx`), XPS, Parquet (exporter en CSV), 7z/RAR (extraire d'abord), fichiers Office chiffrés (retirer le mot de passe), binaires inconnus.
+Non convertibles (message explicite + piste) : Apple iWork sans LibreOffice (exporter en PDF/DOCX), Figma `.fig` (lecture via le MCP Figma et le lien du fichier, sinon export SVG/PDF/PNG — voir SKILL.md), Sketch, Publisher, Visio binaire `.vsd` (enregistrer en `.vsdx`), XPS, Parquet (exporter en CSV), 7z/RAR (extraire d'abord), fichiers Office chiffrés (retirer le mot de passe), binaires inconnus.
 
 ## Détail par famille
 

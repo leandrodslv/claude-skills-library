@@ -32,7 +32,7 @@ UNSUPPORTED_HINTS: Dict[str, str] = {
     "vsd": "Visio binaire : exporter en PDF/SVG ou enregistrer en .vsdx",
     "7z": "archive 7-Zip : extraire d'abord (7z x archive.7z) puis relancer sur le dossier",
     "rar": "archive RAR : extraire d'abord (unrar x archive.rar) puis relancer sur le dossier",
-    "fig": "fichier Figma (.fig) : exporter les frames en SVG, PDF ou PNG depuis Figma",
+    "fig": "fichier Figma (.fig) : avec le MCP Figma, lire le fichier via son lien Figma ; sinon exporter les frames en SVG, PDF ou PNG depuis Figma",
 }
 
 
