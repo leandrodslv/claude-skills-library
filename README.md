@@ -209,6 +209,7 @@ Utile à tous les métiers utilisant Claude Code, pas seulement aux devs.
 |---------|-------------|--------|-----------|
 | `brainstorming` | Facilitation de sessions de brainstorming/idéation (HMW, SCAMPER, Crazy 8s, brainwriting...), sélection automatique de la méthode adaptée. | Original (skill personnel) | Aucun |
 | `naming` | Naming créatif pour projets, artistes IA/musicaux, agents IA et workflows — shortlist commentée avec taglines. | Original (skill personnel) | Aucun |
+| `atelier-ideation-figma` | Prépare et construit dans FigJam un atelier d'idéation prêt à animer (Brainstorming, Brainwriting, Storyboard, Crazy 8, 6-to-1, ateliers d'alignement design/dev), en synchrone ou asynchrone, avec le kit d'animation. | Original (skill personnel) | Accès Figma (MCP Figma) |
 
 ### Conversion de fichiers
 
