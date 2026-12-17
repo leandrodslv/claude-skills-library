@@ -10,6 +10,7 @@ L'utilisateur donne un fichier ou un dossier qui n'est pas du texte brut et veut
 2. **Convertir** : `python3 scripts/convert.py <fichier_ou_dossier> -o md/` (un `.md` par fichier + `INDEX.md` + `RAPPORT.md` + `_report.json`).
 3. **Lire `md/RAPPORT.md`** : fiable / à relire (avec la raison) / à lire visuellement / non converti.
 4. **Passages non textuels** (scan, photo, schéma sans texte) : le Markdown contient `> **[À COMPLÉTER : …]**` et `_report.json → vision_needed` donne l'image à ouvrir. **Si tu sais lire une image**, ouvre-la, transcris fidèlement et remplace le marqueur ; ne rien inventer (`[illisible]` en cas de doute). **Sinon**, laisse le marqueur et dis à l'utilisateur ce qui n'a pas été lu. Gabarits : `references/vision-protocol.md`.
+4 bis. **Fichiers Figma (`.fig`)** : non lisibles hors ligne (statut `unsupported`). Si tu as accès aux outils Figma (MCP Figma) : demande le lien Figma du fichier, extrais pages, frames, textes et composants, et écris `<nom>.md` dans le dossier de sortie, sans rien inventer, avec l'accord de l'utilisateur. Sinon : demande un export SVG, PDF ou PNG et relance la conversion.
 5. **Vérifier** : `python3 scripts/convert.py --check md/` doit répondre « aucun problème détecté ».
 6. **Livrer** : où sont les `.md`, ce qui a demandé une lecture visuelle, ce qui reste limité. Ne pas afficher des milliers de lignes.
 
