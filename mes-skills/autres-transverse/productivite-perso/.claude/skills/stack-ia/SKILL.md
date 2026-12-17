@@ -5,7 +5,7 @@ description: >
   l'utilisateur (ce dépôt, rangé par origine, métier et catégorie) pour un projet donné — une
   application, un site, un logiciel, une recherche UX, un atelier, une
   identité de marque, etc. Analyse l'intention du projet, consulte le
-  catalogue interne des ~95 skills disponibles (avec leurs prérequis), puis
+  catalogue interne des ~100 skills disponibles (avec leurs prérequis), puis
   recommande un sous-ensemble pertinent
   organisé par phase (recherche, design, développement, qualité,
   déploiement) avec la raison de chaque choix et l'ordre d'invocation

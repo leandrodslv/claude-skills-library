@@ -11,18 +11,23 @@ du README) : « Aucun » = il suffit de Claude Code ; sinon, un accès (MCP Figm
 MCP Notion, serveur MCP `code-review-graph`…) ou un outil (Python 3, Node.js,
 CLI `gh`…) que l'utilisateur doit avoir de son côté.
 
-**Total : 94 skills.**
+**Total : 102 skills.**
 
 ## 🧑 Mes skills
 
 ### 🎨 Design — Accessibilité
 - **`color-contrast-checker`** (📁 `mes-skills/design/accessibilite`) — Analyse le contraste de couleurs d'une image (maquette, capture d'écran) et produit un rapport d'accessibilité WCAG/RGAA. _(source : Original (skill personnel))_ · **prérequis : Aucun**
+- **`design-inclusif`** (📁 `mes-skills/design/accessibilite`) — Design inclusif : revue « qui est exclu », atelier stress cases, formulaires et contenus sensibles, checklist par phase ; renvoie aux skills RGAA pour la conformité. _(source : Original (skill personnel))_ · **prérequis : Aucun**
 
 ### 🎨 Design — UX Research
 - **`ux-research`** (📁 `mes-skills/design/ux-research`) — Génère des guides d'entretien utilisateur et questionnaires UX complets en français. _(source : Original (skill personnel))_ · **prérequis : Aucun**
 - **`uxr-preparation`** (📁 `mes-skills/design/ux-research`) — Prépare des entretiens UXR semi-directifs de A à Z et écrit dans Notion. _(source : Original (skill personnel))_ · **prérequis : Accès Notion (MCP Notion)**
 - **`uxr-synthese`** (📁 `mes-skills/design/ux-research`) — Analyse et synthétise des notes d'entretiens (Dit/Fait/Ressent/Besoin, affinity mapping, insights, persona). _(source : Original (skill personnel))_ · **prérequis : Accès Notion (MCP Notion)**
 - **`uxr-recherche-secondaire`** (📁 `mes-skills/design/ux-research`) — Mène une recherche secondaire UX (desk research) rigoureuse, sources notées par fiabilité. _(source : Original (skill personnel))_ · **prérequis : Recherche web**
+- **`test-utilisateur`** (📁 `mes-skills/design/ux-research`) — Prépare, anime et analyse des tests d'utilisabilité (tâches, script, grille, SUS, gravité, rapport), mode test léger. _(source : Original (skill personnel))_ · **prérequis : Accès Notion (MCP Notion) pour l'écriture dans Notion**
+- **`audit-ergonomique`** (📁 `mes-skills/design/ux-research`) — Audit ergonomique / évaluation heuristique (Norman, Bastien & Scapin, Krug) avec rapport priorisé. _(source : Original (skill personnel))_ · **prérequis : Aucun**
+- **`lean-ux`** (📁 `mes-skills/design/ux-research`) — Lean UX : problem statement, hypothèses priorisées, proto-personas, MVP et plan d'expérience. _(source : Original (skill personnel))_ · **prérequis : Aucun (MCP Figma optionnel)**
+- **`defendre-ses-choix`** (📁 `mes-skills/design/ux-research`) — Présenter et défendre ses choix de design devant un client, traiter les objections, jeux de co-décision (Gamestorming), journal de décisions. _(source : Original (skill personnel))_ · **prérequis : Aucun**
 
 ### 🤝 Handoff Design↔Dev
 - **`figma-to-code`** (📁 `mes-skills/handoff-design-dev`) — Convertit une maquette Figma en code HTML/CSS, React ou Vue pixel-perfect. _(source : Original (skill personnel))_ · **prérequis : Accès Figma (MCP Figma)**
@@ -34,6 +39,9 @@ CLI `gh`…) que l'utilisateur doit avoir de son côté.
 ### 💻 Dev — Spécifications produit
 - **`prd-from-sources`** (📁 `mes-skills/dev/specifications-produit`) — Rédige un PRD au format BMAD à partir de documents sources convertis en Markdown (exigences citées, questions ouvertes, rien d'inventé) ; un vérificateur (`check_prd.py`) contrôle sources, orphelins et références. Suite de `to-markdown`. _(source : Original (skill personnel))_ · **prérequis : Python 3**
 
+### 💻 Dev — Sécurité
+- **`securite-applicative`** (📁 `mes-skills/dev/securite`) — Sécurité applicative pour non-experts : exigences, threat model, revue priorisée, checklist de mise en ligne, réponse à incident (défensif). _(source : Original (skill personnel))_ · **prérequis : Aucun**
+
 ### 🔁 Autres / Transverse
 - **`git-github`** (📁 `mes-skills/autres-transverse/git-github-accessible-aux-non-devs`) — Automatisation Git & GitHub de bout en bout : commits conventionnels, push/pull, branches, PR, issues, Actions, Dependabot, releases. Pensé pour rendre Git accessible à qui ne le maîtrise pas (designers, PM...), pas seulement aux devs. _(source : Original (skill personnel))_ · **prérequis : git + CLI `gh` connecté à GitHub**
 - **`context-keeper`** (📁 `mes-skills/autres-transverse/productivite-perso`) — Crée, met à jour et restaure un fichier de contexte maître capturant l'état de tous les projets en cours pour reprendre instantanément dans n'importe quelle conversation. _(source : Original (skill personnel))_ · **prérequis : Aucun**
@@ -41,6 +49,8 @@ CLI `gh`…) que l'utilisateur doit avoir de son côté.
 - **`brainstorming`** (📁 `mes-skills/autres-transverse/ideation-creativite`) — Facilitation de sessions de brainstorming/idéation (HMW, SCAMPER, Crazy 8s, brainwriting...), sélection automatique de la méthode adaptée. _(source : Original (skill personnel))_ · **prérequis : Aucun**
 - **`naming`** (📁 `mes-skills/autres-transverse/ideation-creativite`) — Naming créatif pour projets, artistes IA/musicaux, agents IA et workflows — shortlist commentée avec taglines. _(source : Original (skill personnel))_ · **prérequis : Aucun**
 - **`atelier-ideation-figma`** (📁 `mes-skills/autres-transverse/ideation-creativite`) — Construit dans FigJam un atelier d'idéation prêt à animer (brainstorming, brainwriting, sketching, alignement design/dev), synchrone ou asynchrone, avec le kit d'animation. _(source : Original (skill personnel))_ · **prérequis : Accès Figma (MCP Figma)**
+- **`design-sprint`** (📁 `mes-skills/autres-transverse/ideation-creativite`) — Design sprint de 5 jours ou variantes : kit d'animation minuté, exercices, test du vendredi, tableau FigJam. _(source : Original (skill personnel))_ · **prérequis : Aucun (MCP Figma optionnel)**
+- **`estimation-forfait`** (📁 `mes-skills/autres-transverse/gestion-de-projet`) — Estimer, chiffrer et piloter un projet au forfait : fourchettes, devis avec hypothèses et exclusions, suivi, négociation. _(source : Original (skill personnel))_ · **prérequis : Aucun**
 - **`to-markdown`** (📁 `mes-skills/autres-transverse/conversion-de-fichiers`) — Convertit n'importe quel fichier (Word, PowerPoint, Excel, OpenDocument, RTF, PDF texte/scanné avec OCR, SVG et diagrammes → Mermaid, HTML, EPUB, e-mails, notebooks, JSON/XML/YAML, images, archives, dossiers) en Markdown fiable pour l'IA : contrôle qualité automatique, moteurs externes optionnels testés avant usage, lecture visuelle guidée pour les scans et schémas, 100 % local. _(source : Original (skill personnel))_ · **prérequis : Python 3 (outils externes optionnels)**
 
 ## 🌐 Skills importés

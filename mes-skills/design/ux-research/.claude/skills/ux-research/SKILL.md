@@ -25,6 +25,23 @@ L'utilisateur arrive souvent avec une **capacité produit ("capa")** ou une user
 
 > Si l'utilisateur ne précise pas le format, **proposer les deux** avec une recommandation motivée.
 
+### Vérifier que la méthode est la bonne
+
+Avant de générer, situer la demande en une ligne : **stade du projet** (cadrage,
+découverte, validation), **orientation** (générative ou évaluative) et **nature
+de la question** (mesurer → quantitatif ; comprendre → qualitatif). Si
+l'entretien ou le sondage ne répond pas à la question posée, le dire et proposer
+la méthode adaptée. Grille de choix, tableau des méthodes, combinaisons et
+recherche à petit budget → `references/choisir-methode.md`.
+
+Rediriger vers le bon skill quand c'est plus pertinent :
+- évaluer une interface, un prototype ou un parcours (tâches, taux de réussite,
+  problèmes d'utilisabilité) → `test-utilisateur`
+- préparation complète d'entretiens avec recrutement et plan de recherche →
+  `uxr-preparation`
+- d'abord comprendre ce qui est déjà connu → `uxr-recherche-secondaire`
+- évaluation experte d'une interface, sans utilisateurs → `audit-ergonomique`
+
 ---
 
 ## Étape 2 — Choisir le bon format
@@ -123,6 +140,8 @@ Générer le fichier avec `openpyxl` en Python. Formater les en-têtes en gras s
 4. **Respecter la logique participant** : partir de leur vécu, pas du produit
 5. **Toujours inclure une phase de mise en confiance** en début d'entretien
 6. **Toujours inclure une clôture** : "Avez-vous des questions ? Y a-t-il quelque chose d'important que je n'ai pas abordé ?"
+7. **Chaque question se rattache à un objectif de recherche** : sinon la reformuler ou la retirer
+8. **Varier les types de questions** (processus, explication, description, temporelle, frictions, idéal) et monter progressivement en complexité → section « Écrire de bonnes questions » de `references/entretien-qualitatif.md`
 
 ---
 

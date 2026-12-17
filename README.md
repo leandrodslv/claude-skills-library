@@ -131,6 +131,7 @@ Skills que j'ai écrits moi-même, sans dépôt externe derrière. Classés par
 | Skill | Description | Source | Prérequis |
 |---------|-------------|--------|-----------|
 | `color-contrast-checker` | Analyse le contraste de couleurs d'une image (maquette, capture d'écran) et produit un rapport d'accessibilité WCAG/RGAA. | Original (skill personnel) | Aucun |
+| `design-inclusif` | Revue inclusive, atelier « stress cases » et checklist par phase pour concevoir pour les exclusions et les situations réelles (handicaps permanents, temporaires, situationnels). Complète les skills RGAA. | Original (skill personnel) | Aucun |
 
 ### UX Research
 
@@ -142,6 +143,10 @@ Skills que j'ai écrits moi-même, sans dépôt externe derrière. Classés par
 | `uxr-preparation` | Prépare des entretiens UXR semi-directifs de A à Z (cadrage, profil participant, guide en 5 phases, checklist, grille de notes, biais à surveiller) et écrit dans Notion. | Original (skill personnel) | Accès Notion (MCP Notion) |
 | `uxr-synthese` | Analyse et synthétise des notes d'entretiens (grille Dit/Fait/Ressent/Besoin, affinity mapping, insights priorisés, persona, patterns cross-entretiens) et écrit dans Notion. | Original (skill personnel) | Accès Notion (MCP Notion) |
 | `uxr-recherche-secondaire` | Mène une recherche secondaire UX (desk research) rigoureuse : sources notées par fiabilité, triangulation, insights avec niveau de confiance, restitution exportable en Word. | Original (skill personnel) | Recherche web |
+| `test-utilisateur` | Prépare, anime et analyse des tests utilisateurs : tâches, script de modération, grille d'observation, consentement, métriques (SUS), gravité, rapport ; mode « test léger » petit budget. | Original (skill personnel) | Accès Notion (MCP Notion) pour l'écriture dans Notion |
+| `audit-ergonomique` | Audit ergonomique d'une interface selon Norman, Bastien & Scapin et Krug : rapport priorisé problème → principe violé → gravité → recommandation. | Original (skill personnel) | Aucun |
+| `lean-ux` | Lean UX pas à pas : problem statement, hypothèses priorisées, proto-personas, plan d'expérience / MVP, option FigJam. | Original (skill personnel) | Aucun (MCP Figma optionnel pour FigJam) |
+| `defendre-ses-choix` | Préparer, présenter et défendre ses choix de design devant un client : justification, réponses aux objections, jeux (Gamestorming) pour aligner, prioriser et décider. | Original (skill personnel) | Aucun |
 
 ---
 
@@ -173,6 +178,14 @@ Skills que j'ai écrits moi-même, sans dépôt externe derrière. Classés par
 | Skill | Description | Source | Prérequis |
 |---------|-------------|--------|-----------|
 | `prd-from-sources` | Rédige un PRD au format BMAD officiel à partir de documents déjà convertis en Markdown : chaque exigence cite sa source, un vérificateur (`check_prd.py`) contrôle sources, orphelins et références, rien n'est inventé. Suite de `to-markdown`. | Original (skill personnel) | Python 3 |
+
+### Sécurité
+
+📁 `mes-skills/dev/securite/.claude/skills/<nom>/`
+
+| Skill | Description | Source | Prérequis |
+|---------|-------------|--------|-----------|
+| `securite-applicative` | Sécurité applicative pour non-experts (sites et petites applis, Supabase, Vercel) : exigences, threat model, revue de code priorisée, checklist de mise en ligne, incidents. Défensif uniquement. | Original (skill personnel) | Aucun |
 
 ---
 
@@ -210,6 +223,15 @@ Utile à tous les métiers utilisant Claude Code, pas seulement aux devs.
 | `brainstorming` | Facilitation de sessions de brainstorming/idéation (HMW, SCAMPER, Crazy 8s, brainwriting...), sélection automatique de la méthode adaptée. | Original (skill personnel) | Aucun |
 | `naming` | Naming créatif pour projets, artistes IA/musicaux, agents IA et workflows — shortlist commentée avec taglines. | Original (skill personnel) | Aucun |
 | `atelier-ideation-figma` | Prépare et construit dans FigJam un atelier d'idéation prêt à animer (Brainstorming, Brainwriting, Storyboard, Crazy 8, 6-to-1, ateliers d'alignement design/dev), en synchrone ou asynchrone, avec le kit d'animation. | Original (skill personnel) | Accès Figma (MCP Figma) |
+| `design-sprint` | Prépare, anime et exploite un design sprint de 5 jours ou ses variantes (4 jours, à distance, en classe) : kit d'animation minuté, test du vendredi, tableau FigJam. | Original (skill personnel) | Aucun (MCP Figma optionnel pour FigJam) |
+
+### Gestion de projet
+
+📁 `mes-skills/autres-transverse/gestion-de-projet/.claude/skills/<nom>/`
+
+| Skill | Description | Source | Prérequis |
+|---------|-------------|--------|-----------|
+| `estimation-forfait` | Estimer, chiffrer et piloter un projet design ou web au forfait : fourchettes avec niveau de confiance, devis protecteur, suivi, hors périmètre, négociation. | Original (skill personnel) | Aucun |
 
 ### Conversion de fichiers
 

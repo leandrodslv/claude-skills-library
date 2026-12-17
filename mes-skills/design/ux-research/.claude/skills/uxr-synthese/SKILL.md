@@ -6,12 +6,14 @@ description: >
   (grille Dit/Fait/Ressent/Besoin), affinity mapping par thèmes émergents, insights
   priorisés (5 max) avec HMW, esquisse persona (mode 1 entretien), patterns
   cross-entretiens + recommandations design (mode 2+ entretiens), et profils à
-  recruter pour la suite. Écrit automatiquement dans la page Notion "Synthèse &
+  recruter pour la suite ; sur demande, une restitution décideurs. Écrit
+  automatiquement dans la page Notion "Synthèse &
   insights" du projet correspondant, ajoute un lien vers la Préparation, et met à
   jour le statut de la carte à "Terminé".
   Déclencher dès que l'utilisateur colle des notes d'entretien, un verbatim,
   un transcript, ou demande "analyse mes notes", "synthèse d'entretien", "quels sont
-  les insights", "que retenir de cet entretien", "fais la synthèse du projet [nom]".
+  les insights", "que retenir de cet entretien", "fais la synthèse du projet [nom]",
+  "prépare la restitution".
   Toujours utiliser ce skill plutôt qu'une réponse générique pour toute analyse
   qualitative de données d'entretien.
 ---
@@ -39,8 +41,8 @@ Tu ne génères jamais de solutions avant d'avoir terminé l'analyse.
 
 ### Mode Notion — L'utilisateur donne un nom de projet sans coller de notes
 Exemples déclencheurs :
-- "fais la synthèse du projet EDF"
-- "analyse les notes de Nathalie"
+- "fais la synthèse du projet Mobilité"
+- "analyse les notes de l'entretien 3"
 - "synthèse projet [nom]"
 
 → Dans ce cas :
@@ -59,6 +61,13 @@ Exemples déclencheurs :
 
 - 1 entretien dans les notes → livrables 1 à 4 + 7
 - 2+ entretiens dans les notes → livrables 1 à 7
+- Livrable 8 (restitution) → uniquement sur demande ("prépare la restitution",
+  "résumé pour la direction", "rapport")
+- Gros volume (4+ entretiens ou plusieurs preneurs de notes) → découper d'abord
+  en unités d'information codées P#, voir `references/codage-analyse.md`
+- Notes de **test utilisateur** (tâches, réussites, échecs, temps) → le skill
+  `test-utilisateur` calcule les métriques et la gravité des problèmes ; ce
+  skill reste utilisable pour les verbatims et les thèmes
 
 ---
 
@@ -84,6 +93,12 @@ Pour chaque thème :
 - Nom court issu des données (pas un label générique)
 - 2-4 verbatims associés
 - Pattern observé + fréquence + intensité émotionnelle : faible / moyenne / forte
+
+Une note qui contient deux idées se coupe en deux avant regroupement. Si les
+données s'y prêtent, proposer un second regroupement selon un autre angle (par
+étape du parcours, par profil) et signaler ce qu'il révèle de différent.
+Méthodes complémentaires (quadrants, fréquence, spectre) :
+`references/codage-analyse.md`.
 
 ### LIVRABLE 3 — INSIGHTS PRIORISÉS (5 max)
 
@@ -119,6 +134,24 @@ Pour chaque thème :
 - Questions restées sans réponse
 - Contradictions à résoudre (2+ entretiens)
 
+### LIVRABLE 8 — RESTITUTION (sur demande)
+
+Pour partager les résultats avec l'équipe ou des décideurs qui n'ont pas suivi
+l'étude. Chaque élément doit répondre à « Et alors ? » (quelle décision cela
+éclaire-t-il ?).
+- **Résumé décideurs** (1 page ou 5-10 diapositives) : méthode en 2 lignes,
+  3-5 constats avec leur preuve, implications, prochaine étape
+- **Rapport complet** si demandé : introduction, points saillants, méthode,
+  participants, périmètre, résultats, recommandations, prochaines étapes
+- Livrables visuels adaptés (parcours, persona, flux…) et traduction des
+  insights en tâches de backlog
+- Proposer la prochaine étude (questions ouvertes, lacunes du livrable 7)
+Structure détaillée, preuves qui convainquent, choix des visuels et argument
+du retour sur investissement : `references/restitution-parties-prenantes.md`.
+
+Ce livrable reformule les insights pour un public ; il ne crée pas de nouvelles
+conclusions et garde les niveaux de certitude du livrable 3.
+
 ---
 
 ## ÉTAPE FINALE — ÉCRITURE DANS NOTION
@@ -141,3 +174,6 @@ Pour chaque thème :
 - JAMAIS de recommandations design sur 1 seul entretien
 - JAMAIS "il faudrait..." ou "on devrait..." dans les insights
 - JAMAIS combler les silences des données avec des suppositions non signalées
+- JAMAIS de pourcentages sur un échantillon qualitatif : écrire "4 participants sur 6"
+- TOUJOURS garder dans la restitution (livrable 8) les mêmes niveaux de certitude
+  et la même règle : pas de recommandations design sur 1 seul entretien
