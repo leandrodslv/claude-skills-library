@@ -199,7 +199,7 @@ Utile à tous les métiers utilisant Claude Code, pas seulement aux devs.
 | Skill | Description | Source | Prérequis |
 |---------|-------------|--------|-----------|
 | `context-keeper` | Crée, met à jour et restaure un fichier de contexte maître capturant l'état de tous les projets en cours pour reprendre instantanément dans n'importe quelle conversation. | Original (skill personnel) | Aucun |
-| `stack-ia` | Compose une "stack" de skills à partir de **cette bibliothèque** (pas de l'écosystème externe, voir `find-skills` pour ça) pour un projet donné — appli, site, logiciel, workflow n8n, branding... Analyse le projet, consulte le catalogue interne (`references/catalog.md`), et recommande un sous-ensemble pertinent organisé par phase. | Original (skill personnel) | Aucun |
+| `stack-ia` | Compose une "stack" de skills à partir de **cette bibliothèque** (pas de l'écosystème externe, voir `find-skills` pour ça) pour un projet donné — appli, site, logiciel, recherche UX, atelier, branding... Analyse le projet, consulte le catalogue interne (`references/catalog.md`), et recommande un sous-ensemble pertinent organisé par phase. | Original (skill personnel) | Aucun |
 
 ### Idéation / créativité
 
@@ -605,7 +605,7 @@ dans le même dossier.
 
 ### 4. Référencer le skill
 
-Ajoute sa ligne dans le tableau de sa catégorie du README, dans le catalogue de `stack-ia` (`mes-skills/autres-transverse/productivite-perso/.claude/skills/stack-ia/references/catalog.md`), et crée son archive `archives/<nom>.zip` (le contenu du dossier, sans dossier parent).
+Ajoute sa ligne dans le tableau de sa catégorie du README, dans le catalogue de `stack-ia` (`mes-skills/autres-transverse/productivite-perso/.claude/skills/stack-ia/references/catalog.md`, avec ses prérequis en fin de ligne), et crée son archive `archives/<nom>.zip` (le contenu du dossier, sans dossier parent).
 
 ### 5. Commit et push
 
