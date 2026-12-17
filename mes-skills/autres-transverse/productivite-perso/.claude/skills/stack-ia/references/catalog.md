@@ -6,7 +6,7 @@ importés) puis par métier et catégorie. Chaque skill se trouve dans
 `<chemin 📁>/.claude/skills/<nom>/`. Si un skill récemment ajouté n'apparaît
 pas ici, se rabattre sur un scan direct de `**/.claude/skills/*/SKILL.md`.
 
-**Total : 93 skills.**
+**Total : 94 skills.**
 
 ## 🧑 Mes skills
 
@@ -35,6 +35,7 @@ pas ici, se rabattre sur un scan direct de `**/.claude/skills/*/SKILL.md`.
 - **`stack-ia`** (📁 `mes-skills/autres-transverse/productivite-perso`) — Compose une "stack" de skills à partir de cette bibliothèque pour un projet donné. _(source : Original (skill personnel))_
 - **`brainstorming`** (📁 `mes-skills/autres-transverse/ideation-creativite`) — Facilitation de sessions de brainstorming/idéation (HMW, SCAMPER, Crazy 8s, brainwriting...), sélection automatique de la méthode adaptée. _(source : Original (skill personnel))_
 - **`naming`** (📁 `mes-skills/autres-transverse/ideation-creativite`) — Naming créatif pour projets, artistes IA/musicaux, agents IA et workflows — shortlist commentée avec taglines. _(source : Original (skill personnel))_
+- **`atelier-ideation-figma`** (📁 `mes-skills/autres-transverse/ideation-creativite`) — Construit dans FigJam un atelier d'idéation prêt à animer (brainstorming, brainwriting, sketching, alignement design/dev), synchrone ou asynchrone, avec le kit d'animation. _(source : Original (skill personnel))_
 - **`to-markdown`** (📁 `mes-skills/autres-transverse/conversion-de-fichiers`) — Convertit n'importe quel fichier (Word, PowerPoint, Excel, OpenDocument, RTF, PDF texte/scanné avec OCR, SVG et diagrammes → Mermaid, HTML, EPUB, e-mails, notebooks, JSON/XML/YAML, images, archives, dossiers) en Markdown fiable pour l'IA : contrôle qualité automatique, moteurs externes optionnels testés avant usage, lecture visuelle guidée pour les scans et schémas, 100 % local. _(source : Original (skill personnel))_
 
 ## 🌐 Skills importés
