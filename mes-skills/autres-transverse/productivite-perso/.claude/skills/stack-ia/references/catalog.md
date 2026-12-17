@@ -6,7 +6,7 @@ importés) puis par métier et catégorie. Chaque skill se trouve dans
 `<chemin 📁>/.claude/skills/<nom>/`. Si un skill récemment ajouté n'apparaît
 pas ici, se rabattre sur un scan direct de `**/.claude/skills/*/SKILL.md`.
 
-**Total : 98 skills.**
+**Total : 93 skills.**
 
 > ℹ️ Les skills d'automatisation n8n (15), d'animation Motion/GSAP (8) et
 > `notion-template-designer` vivent dans le dépôt privé séparé
@@ -67,18 +67,13 @@ pas ici, se rabattre sur un scan direct de `**/.claude/skills/*/SKILL.md`.
 - **`image-to-code-skill`** (📁 `importes/design/generation-visuelle`) — Pipeline image → analyse → implémentation frontend. _(source : [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill))_
 
 ### 🎨 Design — Branding & Identité
-- **`brand`** (📁 `importes/design/branding-identite`) — Positionnement, voix et cohérence de marque. _(source : ClaudeKit Marketing Kit (payant, pas de dépôt public))_
-- **`design`** (📁 `importes/design/branding-identite`) — Branding complet : logos, identité, assets marketing. _(source : ClaudeKit Marketing Kit (payant, pas de dépôt public))_
-- **`design-system`** (📁 `importes/design/branding-identite`) — Architecture de design systems et bibliothèques de composants. _(source : ClaudeKit Marketing Kit (payant, pas de dépôt public))_
 - **`brandkit`** (📁 `importes/design/branding-identite`) — Génération de kits de marque complets. _(source : [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill))_
-- **`banner-design`** (📁 `importes/design/branding-identite`) — Création de bannières marketing et visuels promotionnels. _(source : ClaudeKit Marketing Kit (payant, pas de dépôt public))_
 - **`canvas-design`** (📁 `importes/design/branding-identite`) — Production d'œuvres visuelles, affiches et posters. _(source : [anthropics/skills](https://github.com/anthropics/skills) (officiel Anthropic))_
 - **`brand-guidelines`** (📁 `importes/design/branding-identite`) — Application de la charte visuelle officielle Anthropic. _(source : [anthropics/skills](https://github.com/anthropics/skills) (officiel Anthropic))_
 
 ### 🤝 Handoff Design↔Dev
 - **`figma-design-to-code`** (📁 `importes/handoff-design-dev/design-code`) — Transformation rigoureuse de designs Figma en composants réels. _(source : [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) (officiel Figma))_
 - **`stitch-skill`** (📁 `importes/handoff-design-dev/design-code`) — Workflow compatible Google Stitch. _(source : [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill))_
-- **`slides`** (📁 `importes/handoff-design-dev/design-code`) — Présentations HTML stratégiques avec design system intégré. _(source : ClaudeKit Marketing Kit (produit payant, pas de dépôt public))_
 - **`web-design-guidelines`** (📁 `importes/handoff-design-dev/revue-direction-artistique-code`) — Revue de code UI selon les Web Interface Guidelines (accessibilité, performance, UX — 100+ règles). _(source : [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) (officiel Vercel Labs))_
 - **`frontend-design`** (📁 `importes/handoff-design-dev/revue-direction-artistique-code`) — Design frontend distinctif et haut de gamme (direction artistique, typographie, choix qui évitent l'esthétique générique IA). _(source : [anthropics/skills](https://github.com/anthropics/skills) (officiel Anthropic))_
 

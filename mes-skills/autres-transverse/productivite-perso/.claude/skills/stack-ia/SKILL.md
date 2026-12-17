@@ -65,8 +65,8 @@ recommandation par phase logique du projet, par exemple :
 
 - **Cadrage / idéation** — ex: `brainstorming`, `naming`, `think` (si le
   projet a besoin d'être défriché avant de foncer)
-- **Conception / design** — ex: `design-system`, `ui-ux-pro-max`, `frontend-design`,
-  `figma-to-code`/`html-to-figma`, `brand`/`brandkit` si identité de marque
+- **Conception / design** — ex: `ui-ux-pro-max`, `frontend-design`,
+  `figma-to-code`/`html-to-figma`, `brandkit` si identité de marque
 - **Développement / implémentation** — ex: `n8n-workflow-patterns` +
   `n8n-subworkflows` + `n8n-expression-syntax` pour un workflow n8n avec
   sous-workflows, ou `gsap-*` pour de l'animation, ou `web-design-guidelines`

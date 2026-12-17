@@ -11,7 +11,7 @@ Ajouter `--repo owner/name` pour agir sur un autre dépôt.
 gh issue list                                   # ouvertes, 30 par défaut
 gh issue list --state all --limit 100
 gh issue list --assignee @me
-gh issue list --author leandrodslv
+gh issue list --author @me
 gh issue list --label bug --label "priority:high"   # ET logique
 gh issue list --milestone "v1.0"
 gh issue list --search "magic link in:title"
@@ -251,11 +251,11 @@ contact_links:
 ## PROJECTS (v2)
 
 ```bash
-gh project list --owner leandrodslv
-gh project view 1 --owner leandrodslv
-gh project item-list 1 --owner leandrodslv
-gh project item-add 1 --owner leandrodslv --url https://github.com/OWNER/REPO/issues/3
-gh project field-list 1 --owner leandrodslv
+gh project list --owner @me
+gh project view 1 --owner @me
+gh project item-list 1 --owner @me
+gh project item-add 1 --owner @me --url https://github.com/OWNER/REPO/issues/3
+gh project field-list 1 --owner @me
 ```
 
 Nécessite le scope `project` sur le token : `gh auth refresh -s project`
