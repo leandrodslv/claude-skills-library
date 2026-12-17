@@ -314,14 +314,14 @@ Rendre exécutable : `chmod +x .git/hooks/pre-commit`
 
 ---
 
-## PATTERNS DE COMMIT POUR LES PROJETS DE LÉANDRO
+## PATTERNS DE COMMIT PAR TYPE DE PROJET (exemples)
 
-### Agents IA (ECHO, LENS, GHOST, PULSE, SCOUT...)
+### Agents IA
 ```
-feat(echo): add multi-step research pipeline
-fix(lens): resolve heuristic scoring for mobile patterns
+feat(research-agent): add multi-step research pipeline
+fix(audit-agent): resolve heuristic scoring for mobile patterns
 docs(agents): update CLAUDE.md with new tool references
-refactor(ghost): extract persona templates to JSON
+refactor(persona-agent): extract persona templates to JSON
 ```
 
 ### Projets créatifs / perso
