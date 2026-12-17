@@ -8,11 +8,6 @@ pas ici, se rabattre sur un scan direct de `**/.claude/skills/*/SKILL.md`.
 
 **Total : 93 skills.**
 
-> ℹ️ Les skills d'automatisation n8n (15), d'animation Motion/GSAP (8) et
-> `notion-template-designer` vivent dans le dépôt privé séparé
-> `claude-skills-n8n-motion` — absents de ce catalogue, qui ne couvre que
-> `claude-skills-library`.
-
 ## 🧑 Mes skills
 
 ### 🎨 Design — Accessibilité
