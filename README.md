@@ -5,8 +5,6 @@
 > Mon espace personnel pour **Claude Code** : un dépôt unique où je centralise les skills et profils `CLAUDE.md` que j'utilise ou développe.
 >
 > **Objectif :** ne rien perdre entre les projets, partager facilement des composants réutilisables et disposer d'une bibliothèque prête à l'emploi partout.
->
-> ℹ️ Les skills d'**automatisation n8n** (15), d'**animation Motion/GSAP** (8) et `notion-template-designer` ont été déplacés vers un dépôt privé dédié (`claude-skills-n8n-motion`), car ils ne concernent que mon usage personnel.
 
 ---
 
