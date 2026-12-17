@@ -246,7 +246,7 @@ git diff-tree --no-commit-id -r --name-only <hash>
 
 ```bash
 # Config globale
-git config --global user.name "Léandro"
+git config --global user.name "Ton Nom"
 git config --global user.email "ton@email.com"
 git config --global core.editor "code --wait"
 
@@ -324,11 +324,11 @@ docs(agents): update CLAUDE.md with new tool references
 refactor(ghost): extract persona templates to JSON
 ```
 
-### Velours Bleu / NPC / projets perso
+### Projets créatifs / perso
 ```
-feat(npc): add charles voice differentiation in Paris script
-chore(velours-bleu): update Suno prompt templates
-docs(npc): add video production pipeline notes
+feat(script): add voice differentiation between characters
+chore(prompts): update music prompt templates
+docs(video): add production pipeline notes
 ```
 
 ### Projets React/Komga/Frontend

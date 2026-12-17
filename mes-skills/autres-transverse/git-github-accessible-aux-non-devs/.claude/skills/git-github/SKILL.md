@@ -1,7 +1,7 @@
 ---
 name: git-github
 description: >
-  Expert Git & GitHub automation pour Léandro. Gère tout le workflow Git : status, staging,
+  Expert Git & GitHub automation, pensé aussi pour les non-devs. Gère tout le workflow Git : status, staging,
   commits conventionnels validés, push, pull, branches, tags — ET la partie GitHub : issues,
   pull requests de bout en bout (création ET review), GitHub Actions (CI/CD), Dependabot et
   alertes de sécurité, GitHub Projects, et releases automatisées via release-please.
@@ -249,7 +249,7 @@ Labels, milestones, templates, création en batch, Projects → `references/issu
 
 ## 8. WORKFLOW "CODE L'ISSUE N" ⭐
 
-Quand Léandro dit "code l'issue 3", "attaque l'issue 11", dérouler intégralement :
+Quand l'utilisateur dit "code l'issue 3", "attaque l'issue 11", dérouler intégralement :
 
 ```bash
 gh issue view 3 --comments                    # 1. LIRE — c'est la spec, ne jamais deviner
@@ -583,10 +583,10 @@ Nommage : `feat/<issue>-<slug>` · `fix/<issue>-<slug>` · `hotfix/<slug>` ·
 ## 14. GITHUB PROJECTS (kanban)
 
 ```bash
-gh project list --owner leandrodslv                     # tous les projects
-gh project item-list 1 --owner leandrodslv               # items du board n°1
-gh project item-add 1 --owner leandrodslv --url <url-issue-ou-pr>
-gh project field-list 1 --owner leandrodslv               # colonnes/champs custom (Status, ...)
+gh project list --owner @me                     # tous les projects
+gh project item-list 1 --owner @me               # items du board n°1
+gh project item-add 1 --owner @me --url <url-issue-ou-pr>
+gh project field-list 1 --owner @me               # colonnes/champs custom (Status, ...)
 ```
 
 Nécessite le scope `project` sur le token : `gh auth refresh -s project`.
@@ -618,7 +618,7 @@ Toujours ignorer : `node_modules/`, `.env`, `.env*.local`, `dist/`, `build/`,
 ## 16. FLOW DÉCISIONNEL
 
 ```
-Léandro veut...
+L'utilisateur veut...
 ├── "commit/push"                       → §2, en passant par la porte §4
 ├── "forcer les conventional commits"   → §5
 ├── "hook avant de push (lint/tests)"   → §6
@@ -654,7 +654,7 @@ Léandro veut...
 ### Format de sortie
 
 ```
-📁 vibe-hub · branche feat/3-magic-link-login
+📁 mon-projet · branche feat/3-magic-link-login
 🎫 Issue #3 — "Remplacer le mot de passe par une connexion par lien magique"
 📝 4 fichiers modifiés, 2 ajoutés
 
@@ -668,7 +668,7 @@ Commandes :
   git push -u origin feat/3-magic-link-login
   gh pr create --base main --fill
 
-✅ PR #14 → https://github.com/leandrodslv/vibe-hub/pull/14
+✅ PR #14 → https://github.com/OWNER/mon-projet/pull/14
 🔄 CI en cours (3 jobs) · gh pr checks 14 --watch
 📦 Impact release : feat → bump minor (0.1.0 → 0.2.0)
 ```

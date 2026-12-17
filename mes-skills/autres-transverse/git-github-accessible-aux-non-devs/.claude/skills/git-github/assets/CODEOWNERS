@@ -6,12 +6,12 @@
 # Nécessaire pour activer "require_code_owner_reviews" en protection de branche
 # (voir SKILL.md §9f). Sans ça, GitHub n'a personne à désigner comme relecteur obligatoire.
 
-# Défaut : tout le repo
-* @leandrodslv
+# Défaut : tout le repo (remplacer @TON-PSEUDO-GITHUB par ton pseudo GitHub)
+* @TON-PSEUDO-GITHUB
 
 # Exemples de règles plus spécifiques (décommenter et adapter quand un deuxième
 # contributeur ou une équipe rejoint le repo) :
-# /src/api/            @leandrodslv
-# /.github/            @leandrodslv
-# *.sql                @leandrodslv
-# /supabase/migrations/ @leandrodslv
+# /src/api/            @TON-PSEUDO-GITHUB
+# /.github/            @TON-PSEUDO-GITHUB
+# *.sql                @TON-PSEUDO-GITHUB
+# /supabase/migrations/ @TON-PSEUDO-GITHUB
