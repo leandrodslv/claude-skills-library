@@ -124,3 +124,4 @@ Si les MCPs suivants sont connectés, proposer l'export :
 ## Références
 
 - Détail des méthodes et templates : `references/methodes.md`
+- Jeux d'idéation complémentaires issus du gamestorming (3-12-3, Image-ination, Mission impossible, 5 pourquoi, Bodystorming, Test NUF…) : `references/gamestorming.md`

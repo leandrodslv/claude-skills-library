@@ -4,7 +4,7 @@ tags:
   - uxr
 ---
 
-# Second cerveau · Cellule UX/UI EDF
+# Second cerveau · Équipe UX/UI
 
 Moteur **Claude Code**. Tout vit sur ce disque — rien n'est publié en ligne.
 

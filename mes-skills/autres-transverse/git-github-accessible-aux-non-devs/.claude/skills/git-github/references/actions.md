@@ -339,7 +339,7 @@ refactor(reader): extract page navigation to custom hook
 chore(deps): upgrade react-query to v5
 ```
 
-### EDF/UX Research
+### Projet UX Research (exemple)
 ```
 feat(iris): add WCAG 2.2 criteria to accessibility persona
 docs(echo): update research protocol for UX interviews

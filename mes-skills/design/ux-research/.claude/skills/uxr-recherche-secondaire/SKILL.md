@@ -85,6 +85,10 @@ secondaire (langues, période) : prendre le défaut et le signaler.
 - Autres sources (données de demande comme Google Trends, contenus publics des
   acteurs, normes et textes juridiques, retours d'expérience, littérature grise,
   preprints et archives) : voir `references/sources-par-domaine.md`, section 4 ter.
+  Analyse de paysage (concurrents, alternatives, contournements) et revue
+  heuristique de l'existant, utiles au cadrage : voir
+  `references/analyse-paysage.md` (ce sont des observations de l'équipe, donc
+  des INFÉRENCES, pas des sources).
   Audio et vidéo ne sont exploitables que via transcription ou notes ; sinon
   les noter "non accessible". Wikipédia sert à cartographier un sujet et à
   trouver des références, jamais de source finale.
@@ -234,7 +238,9 @@ pas preuve pour le nôtre sans le dire.
 - Questions restées sans réponse + pourquoi les sources ne les couvrent pas
 - Contradictions à trancher
 - Hypothèses H1, H2, H3… formulées de façon testable, avec leur source d'origine
-- Méthode adaptée à chaque lacune (entretiens, analytics, test, enquête)
+- Méthode adaptée à chaque lacune (entretiens, analytics, test, enquête) ;
+  grille de choix : `ux-research/references/choisir-methode.md`. Lacune portant
+  sur une interface existante → test utilisateur (skill `test-utilisateur`)
 - Profils à recruter, dont au moins un profil sous-représenté dans les sources
 - 3-5 thèmes de questions d'entretien (pas un guide complet)
 - Pour le guide complet : enchaîner avec `uxr-preparation` en lui passant ce livrable
