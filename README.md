@@ -464,6 +464,20 @@ Utile à tous les métiers utilisant Claude Code, pas seulement aux devs.
 
 ---
 
+# 🧩 Modules BMAD
+
+Modules à ajouter à [BMad Method](https://github.com/bmad-code-org/BMAD-METHOD) **v7** (format Agent Skills). Ils ne font pas partie de BMAD officiel.
+
+| Module | Description | Prérequis |
+|---|---|---|
+| [`product-design`](bmad-modules/product-design/) | **Echo, UX Researcher** : 22 modèles (plan, recherche secondaire optionnelle, entretiens, questionnaire, tests d'utilisabilité, préférence, 5 secondes, A/B, mesure UX, synthèse, personas fondées sur des preuves, JTBD, parcours, service blueprint, card sorting, tree testing, recherche inclusive, design sprint, priorisation, restitution) et un registre de recherche. Il apporte la preuve, Sally (UX Designer de BMAD) conçoit la solution. | BMad Method v7 (`core-tools`), `uv` |
+
+```bash
+npx skills add leandrodslv/claude-skills-library/bmad-modules/product-design/skills/product-design --skill '*'
+```
+
+---
+
 # 🔌 Connecter Figma, Notion et les autres serveurs MCP
 
 Cette bibliothèque **ne contient aucune connexion** : pas de `.mcp.json`, pas

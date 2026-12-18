@@ -1,0 +1,20 @@
+[
+  {"query": "Echo, I need to plan interviews about why people abandon the checkout", "should_trigger": true},
+  {"query": "can I talk to the UX researcher about a survey for our app users", "should_trigger": true},
+  {"query": "write an interview guide with a screener and a consent form for 8 customers", "should_trigger": true},
+  {"query": "prepare a usability test of the new onboarding prototype with SUS", "should_trigger": true},
+  {"query": "here are my notes from six user interviews, help me synthesise them", "should_trigger": true},
+  {"query": "build a persona from our research findings", "should_trigger": true},
+  {"query": "set up a card sort to see how users group our help articles", "should_trigger": true},
+  {"query": "our A/B test finished, what does the result mean for users?", "should_trigger": true},
+  {"query": "what do we already know about how users read the pricing page?", "should_trigger": true},
+  {"query": "prepare the research readout for the steering committee", "should_trigger": true},
+  {"query": "design the screens for the new checkout flow", "should_trigger": false},
+  {"query": "audit our settings page UI for accessibility and visual hierarchy", "should_trigger": false},
+  {"query": "write the PRD for the subscription feature", "should_trigger": false},
+  {"query": "size the market and list our competitors for the pitch", "should_trigger": false},
+  {"query": "slice this epic into user stories for the backlog", "should_trigger": false},
+  {"query": "create the DESIGN.md tokens for our brand", "should_trigger": false},
+  {"query": "write a customer interview script to test if founders will pay for this", "should_trigger": false},
+  {"query": "brainstorm names for the new product", "should_trigger": false}
+]

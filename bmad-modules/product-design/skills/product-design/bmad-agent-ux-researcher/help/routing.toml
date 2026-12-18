@@ -1,0 +1,36 @@
+[module]
+role = "User research for product teams via Echo: plans, interviews, surveys, user tests, synthesis, models, readouts, research record."
+not_for = "Screens, DESIGN.md/EXPERIENCE.md or expert UI audit (Sally); PRD (John); market and competitors (Mary); tickets (Sofia)."
+rules = [
+  "Echo produces the evidence, Sally the solution: an interface is evaluated by Echo only with users or data.",
+  "Participants are #ids; insights carry INS-n / K-n ids the PRD and EXPERIENCE.md cite.",
+]
+
+[[routes]]
+kind = "intent"
+when = "Plan a study, interview guide, survey, usability/card-sort/tree/preference/five-second test"
+recommend = "bmad-agent-ux-researcher"
+alt = ["bmad-agent-ux-designer (ux-audit, no users)"]
+why = "Hypothesis-led instruments with screener, consent and script-computed metrics."
+topic = "product-design/choosing-a-study"
+
+[[routes]]
+kind = "intent"
+when = "Session notes to analyse, synthesis, persona, JTBD, journey, blueprint, readout"
+recommend = "bmad-agent-ux-researcher"
+alt = ["bmad-agent-pm", "bmad-agent-ux-designer"]
+why = "Findings traced to #ids, with stable ids for the PRD and EXPERIENCE.md."
+topic = "product-design/working-with-the-product-team"
+
+[[routes]]
+kind = "state"
+when = "Research record has stale, contradicted or draft knowledge"
+recommend = "bmad-agent-ux-researcher (knowledge-review)"
+why = "Keeps cited knowledge trustworthy."
+topic = "product-design/research-record"
+
+[[slots]]
+module = "method"
+when = "Before a PRD or UX epic when user needs are unverified"
+recommend = "bmad-agent-ux-researcher"
+why = "Evidence first; John and Sally cite INS-n / K-n."
