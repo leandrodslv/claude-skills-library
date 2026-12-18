@@ -1,0 +1,39 @@
+# Both tables in one file: this folder is the product-design module and its one skill.
+
+[bmod]
+code = "product-design"
+version = "1.0.0"
+update_source = "github:leandrodslv/claude-skills-library/bmad-modules/product-design/skills/product-design"
+required_skills = [
+  { skill = "bmad", version = "7.0.0", source = "github:bmad-code-org/BMAD-METHOD/skills/core-tools" },
+  { skill = "bmad-facilitate", version = "7.0.0", source = "github:bmad-code-org/BMAD-METHOD/skills/core-tools" },
+]
+pre_install_message = ""
+post_install_message = """Product Design Research is installed.
+Ask for Echo, the UX Researcher: plan a study against testable hypotheses, prepare interviews, surveys and usability tests, synthesise what users said and did, and present it so the team decides. Echo keeps the research record in one folder of this project, so the PRD and EXPERIENCE.md cite the same insight ids."""
+tour_highlights = [
+  { skills = ["bmad-agent-ux-researcher"], text = "**User Research That Holds Up** — hypothesis-led plans, neutral interview guides with screener and consent, surveys and usability tests with SUS and confidence intervals computed by script" },
+  { skills = ["bmad-agent-ux-researcher"], text = "**Evidence the Team Keeps** — syntheses, evidence-based personas, journeys and readouts with stable insight ids, distilled into a research record with confidence levels" },
+]
+
+# Asked by `bmad setup`. The skill reads the answer as modules.product-design.record_folder.
+[[bmod.config_questions]]
+key = "record_folder"
+prompt = "Where should the research record live (studies, pseudonymised session notes, insights and what the team knows about its users)? It holds no names: participants are #ids."
+default = "{project-root}/research"
+
+[skill]
+recommended_skills = [
+  { skill = "bmad-ingest", source = "github:bmad-code-org/BMAD-METHOD/skills/core-tools" },
+  { skill = "bmad-party-mode", source = "github:bmad-code-org/BMAD-METHOD/skills/core-tools" },
+  { skill = "bmad-agent-ux-designer", source = "github:bmad-code-org/BMAD-METHOD/skills/method" },
+  { skill = "bmad-agent-pm", source = "github:bmad-code-org/BMAD-METHOD/skills/method" },
+]
+
+[skill.help]
+persona = "Echo, UX Research"
+phase = "analyze"
+when = "User research: plans, interviews, surveys, user tests, synthesis, personas, journeys, readouts, research record"
+not_when = "Screens or expert UI audit (Sally); PRD (John); market/competitors (Mary); tickets (Sofia)"
+writes = "{output_folder}/{active_initiative}/<id>-<slug>/ + {modules.product-design.record_folder}/"
+after = ["bmad-agent-pm", "bmad-agent-ux-designer"]
